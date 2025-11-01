@@ -1,0 +1,47 @@
+# AutoGen 0.7 and AI libraries
+autogen==0.7.0
+openai>=1.0.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
+
+# Vector database and retrieval
+faiss-cpu>=1.7.0
+llama-index>=0.10.0
+llama-index-embeddings-openai>=0.1.0
+llama-index-vector-stores-faiss>=0.1.0
+
+# Email processing
+imapclient>=2.3.0
+email-validator>=2.0.0
+beautifulsoup4>=4.12.0
+
+# Template engine
+jinja2>=3.1.0
+
+# Data validation and configuration
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Async and utilities
+aiofiles>=23.0.0
+asyncio-mqtt>=0.16.0
+
+# Database
+sqlite3
+
+# 文本处理
+html2text>=2020.1.16
+
+# 工具库
+rich>=13.0.0
+pandas>=2.0.0
+
+# 开发和测试
+pytest>=7.0.0
+jupyter>=1.0.0
+
+# 其他工具
+matplotlib>=3.7.0
+google-api-python-client>=2.0.0
+pyppeteer>=1.0.0

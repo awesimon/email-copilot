@@ -1,0 +1,56 @@
+[project]
+name = "email-agent"
+version = "0.1.0"
+description = "Build an e-mail assistant from scratch"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-core>=1.0.0",
+    "langchain-openai>=1.0.0",
+    "langgraph>=1.0.0",
+    "langsmith[pytest]>=0.4.37",
+    "pandas",
+    "matplotlib",
+    "pytest",
+    "pytest-xdist",
+    "jupyter>=1.0.0",
+    "langgraph-cli[inmem]>=0.4.0",
+    "google-api-python-client>=2.128.0",
+    "google-auth-oauthlib",
+    "google-auth-httplib2",
+    "python-dotenv",
+    "pyppeteer",
+    "html2text",
+    "rich",
+    # AutoGen 0.7 and related dependencies
+    "autogen-agentchat>=0.7.0",
+    "autogen-core>=0.7.0",
+    "autogen-ext>=0.7.0",
+    # Vector database and RAG
+    "faiss-cpu>=1.7.4",
+    "llama-index>=0.10.0",
+    "llama-index-core>=0.10.0",
+    "llama-index-embeddings-openai>=0.1.0",
+    "llama-index-vector-stores-faiss>=0.1.0",
+    # Email processing
+    "imapclient>=2.3.1",
+    "email-validator>=2.1.0",
+    "beautifulsoup4>=4.12.0",
+    # Database - sqlite3 is built into Python, no need to install
+    # Template engine
+    "jinja2>=3.1.0",
+    # Additional utilities
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "asyncio-mqtt>=0.16.0",
+    "aiofiles>=23.0.0",
+    "pyautogen>=0.10.0",
+    "aioimaplib>=2.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["mypy>=1.11.1", "ruff>=0.6.1"]
+
+[build-system]
+requires = ["setuptools>=73.0.0", "wheel"]
+build-backend = "setuptools.build_meta"

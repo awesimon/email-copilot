@@ -1,0 +1,75 @@
+2025-11-01 12:52:55 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 12:52:55 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=10, max_emails_per_check=10, days_to_check=1, skip_spam=True, log_level='DEBUG', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 12:52:55 - EmailService - INFO - 服务事件 - 执行单次邮件检查模式
+2025-11-01 12:52:55 - EmailService - INFO - 服务事件 - 执行单次邮件检查
+2025-11-01 12:52:55 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 12:52:55 - EmailService - ERROR - 错误发生在: 检查和处理邮件 - 错误详情: fetch_recent_unread_emails() got an unexpected keyword argument 'minutes'
+2025-11-01 12:54:05 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 12:54:05 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=10, max_emails_per_check=10, days_to_check=1, skip_spam=True, log_level='DEBUG', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 12:54:05 - EmailService - INFO - 服务事件 - 执行单次邮件检查模式
+2025-11-01 12:54:05 - EmailService - INFO - 服务事件 - 执行单次邮件检查
+2025-11-01 12:54:05 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 12:54:07 - EmailService - INFO - 服务事件 - 没有新的未读邮件
+2025-11-01 13:01:54 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 13:01:54 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=10, max_emails_per_check=10, days_to_check=1, skip_spam=True, log_level='DEBUG', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 13:01:54 - EmailService - INFO - 服务事件 - 执行单次邮件检查模式
+2025-11-01 13:01:54 - EmailService - INFO - 服务事件 - 执行单次邮件检查
+2025-11-01 13:01:54 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 13:01:57 - EmailService - INFO - 服务事件 - 没有新的未读邮件
+2025-11-01 13:02:48 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 13:02:48 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=10, max_emails_per_check=10, days_to_check=1, skip_spam=True, log_level='DEBUG', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 13:02:48 - EmailService - INFO - 服务事件 - 执行单次邮件检查模式
+2025-11-01 13:02:48 - EmailService - INFO - 服务事件 - 执行单次邮件检查
+2025-11-01 13:02:48 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 13:02:50 - EmailService - INFO - 服务事件 - 没有新的未读邮件
+2025-11-01 14:48:51 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 14:48:51 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=10, max_emails_per_check=10, days_to_check=1, skip_spam=True, log_level='DEBUG', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 14:48:51 - EmailService - INFO - 服务事件 - 执行单次邮件检查模式
+2025-11-01 14:48:51 - EmailService - INFO - 服务事件 - 执行单次邮件检查
+2025-11-01 14:48:51 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 14:48:53 - EmailService - INFO - 服务事件 - 发现 9 封未读邮件
+2025-11-01 14:50:37 - EmailService - INFO - 服务事件 - 代理初始化完成
+2025-11-01 14:50:37 - EmailService - INFO - 服务事件 - 服务初始化完成 | config=EmailServiceConfig(check_interval_minutes=1, max_emails_per_check=5, days_to_check=1, skip_spam=True, log_level='INFO', log_file='email_service.log', auto_mark_read=True, user_interaction_timeout=300, enable_auto_reply=True, require_user_confirmation=True)
+2025-11-01 14:50:37 - EmailService - INFO - 服务事件 - 启动持续监听模式
+2025-11-01 14:50:37 - EmailService - INFO - 服务事件 - 邮件监听服务启动 | interval=1分钟
+2025-11-01 14:50:37 - EmailService - INFO - 服务事件 - 开始检查未读邮件
+2025-11-01 14:50:39 - EmailService - INFO - 服务事件 - 发现 5 封未读邮件
+2025-11-01 14:50:39 - EmailService - INFO - 邮件处理 - 开始处理邮件 | email_id=unknown | status=开始
+2025-11-01 14:51:31 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:31 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:35 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:35 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:36 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:36 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:37 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:38 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:51:39 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:51:39 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:20 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:21 - EmailService - INFO - 服务事件 - 收到停止指令
+2025-11-01 14:52:22 - EmailService - INFO - 服务事件 - 收到停止信号 | signal=2
+2025-11-01 14:52:22 - EmailService - INFO - 服务事件 - 收到停止指令

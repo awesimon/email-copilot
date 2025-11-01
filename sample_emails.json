@@ -1,0 +1,17 @@
+[
+  {
+    "sender": "client@business.com",
+    "subject": "合作提案讨论",
+    "content": "我们对您的产品很感兴趣，希望能安排一次会议详细讨论合作的可能性。"
+  },
+  {
+    "sender": "hr@company.com",
+    "subject": "面试安排通知",
+    "content": "恭喜您通过了初步筛选，我们想邀请您参加下周的面试。请确认您的可用时间。"
+  },
+  {
+    "sender": "spam@fake.com",
+    "subject": "恭喜中奖！",
+    "content": "恭喜您中了100万大奖！请立即点击链接领取奖金，机会难得！"
+  }
+]

@@ -1,0 +1,6 @@
+/.trae/
+/.venv/
+/email_agent.egg-info/
+/src/email_agent.egg-info/
+/.env
+.idea/
